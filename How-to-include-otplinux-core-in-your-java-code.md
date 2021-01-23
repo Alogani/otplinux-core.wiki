@@ -53,6 +53,7 @@ Generally secretKeys and other informations about OTP are shared via QRCodes
 `Token token = QRCode.getTokenfromQRCodeFile("path_on_tour_computer");`
 
 ### Create a QRCode image from a token
+
 `BufferedImage bufferedImage = QRCode.generateQRCode(token, width: 300, height: 300);`
 
 
@@ -61,6 +62,7 @@ You can then easily save it to a file :
 
 
 Or show it on a javafx app :
+
 `ImageView qrView = new ImageView();`
 
 `qrView.setImage(SwingFXUtils.toFXImage(bufferedImage, null));`
