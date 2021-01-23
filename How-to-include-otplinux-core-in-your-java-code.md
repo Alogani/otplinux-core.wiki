@@ -37,11 +37,12 @@ The last line generate an HOTP entry, with a moving factor of 625, and the passw
 ## Synchronize your tokens with internet clock
 
 It's generally not necessary, but here is how to do it :
+(Warning, be reasonnable to not overload ntpserver who offers this service freely)
 
 `TimeProvider timeProvider = new TimeProvider();`
 
 Example 1 : `timeProvider.updateTime(new String[]{"ntpserver_url"}, multithreading : false);`
-The preceding code tries to synchronize timeProvider with a NTP server clock, if the server doesn't respond in 1000ms, it retries (up to 10 times after a 200ms pause)
+The preceding code tries to synchronize timeProvider with a NTP server clock, if the server doesn't respond in 2000ms, it retries (up to 5 times after a 1000ms pause)
 
 However this will block your program because it will wait the synchronization entirely finish
 
