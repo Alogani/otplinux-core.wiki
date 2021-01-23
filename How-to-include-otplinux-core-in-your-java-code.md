@@ -20,11 +20,11 @@ For HOTP, the moving factor is a counter, which is incremented at each use.
 
 `Token token = new Token("mysecretKey");`
 
-`System.out.println(token.getOTP());`
-
+`System.out.println(token.getOTP());` ->
 This automatically generate a TOTP password based on the system time with an interval of 30s (and with a length of 6 digits and based on SHA1 algorithm).
 
 You can also be more specific :
+
 `Token token = new Token("secretKey", OTPType.TOTP, interval: 30, length: 6, HashFunction.SHA512);`
 
 `Token token = new Token("issuer", "account", OTPType.HOTP, counter: 625, length: 10, HashFunction.SHA256);`
