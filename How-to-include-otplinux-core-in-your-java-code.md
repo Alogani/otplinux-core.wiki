@@ -13,7 +13,7 @@ With otplinux-core.jar, you will have to include some libraries if you want this
 
 Here are the dependencies :
 * To calculate one-time passwords : apache commons-codec v1.15
-* For QRCode management : com.google.zxing-core, v3.4.1 & com.google.zxing-javase, v3.4.1
+* For QR Codes : com.google.zxing-core, v3.4.1 & com.google.zxing-javase, v3.4.1
 * To update NTP time : apache commons-net v3.7.2
 
 
