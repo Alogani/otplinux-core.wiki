@@ -7,11 +7,11 @@ Welcome to the otplinux-core wiki!
 A jar file is provided in this repository.
 See your IDE documentation for importation.
 
-## What is the difference between otplinux-core.jar and otplinux-core-fat.jar ?
+## What is the difference between otplinux-core.jar and otplinux-core-light.jar ?
 
-This program needs dependencies to work. With otplinux-core-fat.jar the dependencies are already included, and everything will work straight of the box.
+This program needs dependencies to work. In otplinux-core.jar the dependencies are already included, and everything will work straight of the box.
 
-With otplinux-core.jar, you will have to include some libraries if you want this program to work. This is the preferred way because you have a better control over your program and knows exactly what it needs to work, you also won't have unnecessary elements.
+With otplinux-core-light.jar, you will have to include some libraries if you want this program to work. This is the preferred way because you have a better control over your program and knows exactly what it needs to work, you also won't have unnecessary elements.
 
 Here are the dependencies :
 * To calculate one-time passwords : apache commons-codec v1.15
