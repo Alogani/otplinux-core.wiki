@@ -5,6 +5,18 @@ Welcome to the otplinux-core wiki!
 A jar file is provided in this repository.
 See your IDE documentation for importation.
 
+## What is the difference between otplinux-core.jar and otplinux-core-fat.jar ?
+
+This program needs dependencies to work. With otplinux-core-fat.jar the dependencies are already included, and everything will work straight of the box.
+
+With otplinux-core.jar, you will have to include some libraries if you want this program to work. This is the preferred way because you have a better control over your program and knows exactly what it needs to work, you also won't have unnecessary elements.
+
+Here are the dependencies :
+* To calculate one-time passwords : apache commons-codec v1.15
+* For QRCode management : com.google.zxing-core, v3.4.1 & com.google.zxing-javase, v3.4.1
+* To update NTP time : apache commons-net v3.7.2
+
+
 # How one-time passwords (OTPs) work ?
 
 In OTP-based authentication methods, the user's OTP app and the authentication server rely on shared secrets. Values for one-time passwords are generated using the Hashed Message Authentication Code (HMAC) algorithm and a moving factor, such as time-based information (TOTP) or an event counter (HOTP). (https://searchsecurity.techtarget.com/definition/one-time-password-OTP)
