@@ -1,6 +1,6 @@
-# **HOW TO INCLUDE OTPLINUX-CORE IN YOUR JAVA CODE ?**
-
 Welcome to the otplinux-core wiki!
+
+# HOW TO INCLUDE OTPLINUX-CORE IN YOUR JAVA CODE ?
 
 # Download
 
